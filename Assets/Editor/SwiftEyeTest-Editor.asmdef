@@ -1,0 +1,10 @@
+{
+  "name": "SwiftEyeTest-Editor",
+  "references": [
+    "SwiftEyeTest"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
