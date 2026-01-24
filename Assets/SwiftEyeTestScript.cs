@@ -89,10 +89,10 @@ public class SwiftEyeTestScript : MonoBehaviour
                 tpAPI = tpAPIGameObject.GetComponent<IDictionary<string, object>>();
             else
                 _tpActive = false;
-            TPParentObj.SetActive(_tpActive);
             if (_tpActive)
                 Debug.LogFormat("[Swift Eye Test #{0}] Twitch plays detected. Adjusting logging accordingly.", _moduleId);
         }
+        TPParentObj.SetActive(_tpActive);
     }
 
     private IEnumerator Sequence()
@@ -285,7 +285,7 @@ public class SwiftEyeTestScript : MonoBehaviour
             }
             var list = new List<int>();
             var input = m.Groups["input"].Value;
-            
+
             foreach (var ch in input)
             {
                 if (ch == ' ' || ch == ',' || ch == ';')
